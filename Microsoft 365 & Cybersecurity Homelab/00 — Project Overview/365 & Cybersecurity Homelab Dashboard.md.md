@@ -31,4 +31,4 @@ Tasks completed
 
 **Current Assignment**
 
-Task 1 — Stand Up the Tenant
+Task — Stand Up the Tenant
