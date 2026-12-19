@@ -14,7 +14,7 @@ Tasks completed
 
 **Project Sections**
 
-- [ ] [[00 — Project Overview]]
+- [x] [[00 — Project Overview]]
     
 - [ ] [[01 — Tenant Setup]]
     
