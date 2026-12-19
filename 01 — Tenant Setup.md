@@ -4,5 +4,3 @@
 - Create a dedicated admin account, separate from your daily-use account
 - Confirm security defaults are on and register MFA with the Authenticator app
 - Create a break-glass account: cloud-only on the .onmicrosoft.com domain, long random password stored offline.
-
-**What to be able to explain after you've finished:** why admin and daily accounts are separate, and what the break-glass account is for.
