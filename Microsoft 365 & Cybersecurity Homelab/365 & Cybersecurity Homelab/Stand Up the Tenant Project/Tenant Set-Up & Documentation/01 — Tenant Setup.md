@@ -28,7 +28,7 @@ if normal administrator authentication fails.
 Pending configuration
 
 ## Validation
-Tested with documentation in 04 - Troubelshooting
+Tested with documentation in 04 - Troubleshooting
 
 ## Evidence
 Insert sanitized screenshots here.
