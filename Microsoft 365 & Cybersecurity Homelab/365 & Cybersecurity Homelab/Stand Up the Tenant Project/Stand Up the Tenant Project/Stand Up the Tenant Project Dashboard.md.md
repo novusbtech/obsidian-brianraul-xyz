@@ -22,7 +22,6 @@ Tasks completed
     
 - [ ] [[03 — Identity & Access Management]]
     
-- [ ] [[04 — Security & Compliance]]
     
 - [ ] [[05 — Troubleshooting & Lessons Learned]]
     
