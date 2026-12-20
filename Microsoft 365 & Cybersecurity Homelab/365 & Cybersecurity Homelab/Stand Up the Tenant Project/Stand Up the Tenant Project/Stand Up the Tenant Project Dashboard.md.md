@@ -22,7 +22,6 @@ Tasks completed
     
 - [ ] [[03 — Identity & Access Management]]
     
-    
 - [ ] [[05 — Troubleshooting & Lessons Learned]]
     
 - [ ] [[06 — Portfolio & Interview Preparation]]
