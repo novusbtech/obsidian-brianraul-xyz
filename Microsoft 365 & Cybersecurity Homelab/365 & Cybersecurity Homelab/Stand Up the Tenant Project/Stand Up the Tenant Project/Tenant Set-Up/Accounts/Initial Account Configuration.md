@@ -1,6 +1,4 @@
 
-# Initial Account Configuration
-
 **Status:** Completed  
 **Date Created:**  
 **Last Updated:**  
