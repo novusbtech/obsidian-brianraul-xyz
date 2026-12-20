@@ -1,1 +1,1 @@
-![[Screenshot 2026-12-20 100115.png]]
+![[Architecture Diagram.png]]
