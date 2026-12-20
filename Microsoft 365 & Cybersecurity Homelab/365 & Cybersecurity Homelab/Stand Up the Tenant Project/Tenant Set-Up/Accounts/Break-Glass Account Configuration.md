@@ -1,4 +1,3 @@
-# Break-Glass Account Configuration
 
 **Status:** In Progress  
 **Account Type:** Cloud-only  
