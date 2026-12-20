@@ -1,2 +1,2 @@
 ## Set-Up of MFA troubleshooting
-- While setting up 
+- While setting up MFA
