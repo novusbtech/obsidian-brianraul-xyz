@@ -1,6 +1,4 @@
 
-# Global Administrator Account Configuration
-
 **Status:** In Progress  
 **Date Created:**  
 **Last Updated:**  
