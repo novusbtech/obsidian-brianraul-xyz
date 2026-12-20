@@ -1,4 +1,4 @@
-# **Microsoft 365 & Cybersecurity Homelab**
+# **Microsoft 365 & Cybersecurity Homelab** Project
 
 PROJECT DASHBOARD · DECEMBER 2026
 
