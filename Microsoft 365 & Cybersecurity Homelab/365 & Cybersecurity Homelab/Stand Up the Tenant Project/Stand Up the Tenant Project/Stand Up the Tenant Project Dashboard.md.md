@@ -24,7 +24,7 @@ Tasks completed
     
 - [ ] [[04 — Troubleshooting & Lessons Learned]]
     
-- [ ] [[06 — Portfolio & Interview Preparation]]
+- [ ] [[05 — Portfolio & Interview Preparation]]
     
 
 **Current Assignment**
