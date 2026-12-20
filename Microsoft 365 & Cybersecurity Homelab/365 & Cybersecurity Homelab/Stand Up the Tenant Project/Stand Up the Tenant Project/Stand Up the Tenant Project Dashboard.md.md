@@ -16,7 +16,7 @@ Tasks completed
 
 - [x] [[00 — Project Overview]]
     
-- [ ] [[01 — Task]]
+- [ ] [[01 — Tenant Setup]]
     
 - [ ] [[02 — Microsoft Entra ID]]
     
