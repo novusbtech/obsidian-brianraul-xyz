@@ -465,7 +465,7 @@ If verification continues to fail:
 - [x] Reviewed existing DNS records.
 - [x] Identified legacy Namecheap MX records.
 - [x] Identified duplicate SPF policies.
-- [ ] Remove unused Namecheap MX records.
+- [x] Remove unused Namecheap MX records.
 - [ ] Remove unused Namecheap SPF record.
 - [ ] Verify Microsoft 365 MX record.
 - [ ] Verify Autodiscover CNAME.
@@ -671,13 +671,13 @@ successfully verifies the DNS configuration.
 
 ## 19. Change Log
 
-| Date | Change | Status |
-|---|---|---|
-| 2026-12-22 | Reviewed Microsoft 365 DNS verification error | Complete |
+| Date       | Change                                          | Status   |
+| ---------- | ----------------------------------------------- | -------- |
+| 2026-12-22 | Reviewed Microsoft 365 DNS verification error   | Complete |
 | 2026-12-22 | Identified Cloudflare authoritative nameservers | Complete |
-| 2026-12-22 | Identified legacy Namecheap MX records | Complete |
-| 2026-12-22 | Identified duplicate SPF policies | Complete |
-| 2026-12-22 | Developed DNS remediation plan | Complete |
-| Pending | Remove legacy DNS records | Pending |
-| Pending | Verify Exchange Online DNS configuration | Pending |
-| Pending | Test email delivery | Pending |
+| 2026-12-22 | Identified legacy Namecheap MX records          | Complete |
+| 2026-12-22 | Identified duplicate SPF policies               | Complete |
+| 2026-12-22 | Developed DNS remediation plan                  | Complete |
+| Pending    | Remove legacy DNS records                       | Pending  |
+| Pending    | Verify Exchange Online DNS configuration        | Pending  |
+| Pending    | Test email delivery                             | Pending  |
