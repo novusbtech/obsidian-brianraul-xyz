@@ -12,7 +12,7 @@ The reason behind this design is that everyday accounts are more frequently expo
 
 This architecture reduces the attack surface and improves accountability when reviewing privileged activity.
 
-#### **Question 2: What is a break-glass account, and why did you create one?**
+##### **Question 2: What is a break-glass account, and why did you create one?**
 
 A break-glass account is a dedicated emergency administrative account that provides a recovery path if normal administrative access becomes unavailable.
 
