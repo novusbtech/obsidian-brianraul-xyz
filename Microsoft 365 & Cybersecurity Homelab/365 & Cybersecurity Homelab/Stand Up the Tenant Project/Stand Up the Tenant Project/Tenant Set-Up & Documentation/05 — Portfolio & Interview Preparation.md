@@ -4,4 +4,10 @@ Question/interview prep: **Want to be able to explain after you've finished:** w
 
 **Question 1: Why did you separate your admin and daily accounts?**
 
-> I implemented a cloud-only emergency access account in Microsoft Entra ID to maintain administrative access during authentication failures or administrative lockouts. The account is separate from daily-use identities and is reserved exclusively for emergency recovery.
+> In my Microsoft 365 homelab, I separated my standard user account from my Global Administrator account to follow the principle of least privilege.
+
+My standard account is used for everyday activities, such as email and Microsoft 365 applications, while my administrative account is reserved for privileged tenant management.
+
+The reason behind this design is that everyday accounts are more frequently exposed to phishing, malicious attachments, and credential theft. If my standard account were compromised, the attacker would not automatically gain administrative control of the tenant.
+
+This architecture reduces the attack surface and improves accountability when reviewing privileged activity.
