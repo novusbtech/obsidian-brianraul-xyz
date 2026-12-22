@@ -21,3 +21,5 @@ Question/interview prep: **Want to be able to explain after you've finished:** w
 *The purpose is to maintain administrative control of the tenant during an emergency. It is not an account I would use for everyday activities or routine administration.*
 
 *I would also protect the account with independent authentication controls, monitor its usage, and periodically validate that it remains accessible.*
+
+**Question 3: What security principles did you apply?**
