@@ -14,10 +14,10 @@ Question/interview prep: **Want to be able to explain after you've finished:** w
 
 ##### **Question 2: What is a break-glass account, and why did you create one?**
 
-A break-glass account is a dedicated emergency administrative account that provides a recovery path if normal administrative access becomes unavailable.
+*A break-glass account is a dedicated emergency administrative account that provides a recovery path if normal administrative access becomes unavailable.*
 
-I created one in my Microsoft 365 tenant to account for scenarios such as administrative lockouts, authentication failures, or misconfigured access policies.
+*I created one in my Microsoft 365 tenant to account for scenarios such as administrative lockouts, authentication failures, or misconfigured access policies.*
 
-The purpose is to maintain administrative control of the tenant during an emergency. It is not an account I would use for everyday activities or routine administration.
+*The purpose is to maintain administrative control of the tenant during an emergency. It is not an account I would use for everyday activities or routine administration.*
 
-I would also protect the account with independent authentication controls, monitor its usage, and periodically validate that it remains accessible.
+*I would also protect the account with independent authentication controls, monitor its usage, and periodically validate that it remains accessible.*
