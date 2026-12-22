@@ -23,3 +23,9 @@ Question/interview prep: **Want to be able to explain after you've finished:** w
 *I would also protect the account with independent authentication controls, monitor its usage, and periodically validate that it remains accessible.*
 
 **Question 3: What security principles did you apply?**
+
+The primary security principles I applied were least privilege, role-based access control, privileged account separation, and defense in depth.
+
+I also incorporated business continuity and risk mitigation by establishing an emergency access account.
+
+Rather than simply configuring Microsoft 365 for functionality, I wanted to design the environment with security, accountability, and recoverability in mind.
