@@ -466,11 +466,11 @@ If verification continues to fail:
 - [x] Identified legacy Namecheap MX records.
 - [x] Identified duplicate SPF policies.
 - [x] Remove unused Namecheap MX records.
-- [ ] Remove unused Namecheap SPF record.
-- [ ] Verify Microsoft 365 MX record.
-- [ ] Verify Autodiscover CNAME.
-- [ ] Confirm DNS propagation.
-- [ ] Complete Microsoft 365 domain verification.
+- [x] Remove unused Namecheap SPF record.
+- [x] Verify Microsoft 365 MX record.
+- [x] Verify Autodiscover CNAME.
+- [x] Confirm DNS propagation.
+- [x] Complete Microsoft 365 domain verification.
 
 ### Exchange Online Configuration
 
