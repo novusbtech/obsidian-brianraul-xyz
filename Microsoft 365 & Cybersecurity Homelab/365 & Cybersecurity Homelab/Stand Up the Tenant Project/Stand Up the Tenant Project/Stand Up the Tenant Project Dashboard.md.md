@@ -16,15 +16,15 @@ Tasks completed
 
 - [x] [[00 — Project Overview]]
     
-- [ ] [[01 — Tenant Setup]]
+- [x] [[01 — Tenant Setup]]
     
-- [ ] [[02 — Microsoft Entra ID]]
+- [x] [[02 — Microsoft Entra ID]]
     
-- [ ] [[03 — Identity & Access Management]]
+- [x] [[03 — Identity & Access Management]]
     
-- [ ] [[04 — Troubleshooting & Lessons Learned]]
+- [x] [[04 — Troubleshooting & Lessons Learned]]
     
-- [ ] [[05 — Portfolio & Interview Preparation]]
+- [x] [[05 — Portfolio & Interview Preparation]]
     
 
 **Current Assignment**
