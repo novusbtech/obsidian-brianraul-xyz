@@ -11,3 +11,5 @@ My standard account is used for everyday activities, such as email and Microsoft
 The reason behind this design is that everyday accounts are more frequently exposed to phishing, malicious attachments, and credential theft. If my standard account were compromised, the attacker would not automatically gain administrative control of the tenant.
 
 This architecture reduces the attack surface and improves accountability when reviewing privileged activity.
+
+**Question 2: What is a break-glass account, and why did you create one?**
