@@ -2,7 +2,7 @@
 
 Question/interview prep: **Want to be able to explain after you've finished:** why admin and daily accounts are separate, and what the break-glass account is for.
 
-**Question 1: Why did you separate your admin and daily accounts?**
+##### **Question 1: Why did you separate your admin and daily accounts?**
 
 In my Microsoft 365 homelab, I separated my standard user account from my Global Administrator account to follow the principle of least privilege.
 
