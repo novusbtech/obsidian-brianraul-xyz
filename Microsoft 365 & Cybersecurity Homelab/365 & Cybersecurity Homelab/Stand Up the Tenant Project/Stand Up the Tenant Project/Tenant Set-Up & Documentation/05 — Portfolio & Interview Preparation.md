@@ -22,7 +22,7 @@ Question/interview prep: **Want to be able to explain after you've finished:** w
 
 *I would also protect the account with independent authentication controls, monitor its usage, and periodically validate that it remains accessible.*
 
-**Question 3: What security principles did you apply?**
+##### **Question 3: What security principles did you apply?**
 
 *The primary security principles I applied were least privilege, role-based access control, privileged account separation, and defense in depth.*
 
