@@ -4,7 +4,7 @@ Question/interview prep: **Want to be able to explain after you've finished:** w
 
 **Question 1: Why did you separate your admin and daily accounts?**
 
-> In my Microsoft 365 homelab, I separated my standard user account from my Global Administrator account to follow the principle of least privilege.
+In my Microsoft 365 homelab, I separated my standard user account from my Global Administrator account to follow the principle of least privilege.
 
 My standard account is used for everyday activities, such as email and Microsoft 365 applications, while my administrative account is reserved for privileged tenant management.
 
