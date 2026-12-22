@@ -507,7 +507,7 @@ Primary Email:
 
 Professional Alias:
 
-`brian.ramirez@brianramirez.xyz`
+`brian@brianramirez.xyz`
 
 Administrative Role:
 
