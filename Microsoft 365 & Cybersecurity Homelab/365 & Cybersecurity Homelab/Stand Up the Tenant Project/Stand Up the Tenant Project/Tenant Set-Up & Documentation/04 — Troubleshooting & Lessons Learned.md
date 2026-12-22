@@ -474,15 +474,15 @@ If verification continues to fail:
 
 ### Exchange Online Configuration
 
-- [ ] Create standard user account.
-- [ ] Assign Microsoft 365 Business Basic license.
-- [ ] Provision Exchange Online mailbox.
+- [x] Create standard user account.
+- [x] Assign Microsoft 365 Business Basic license.
+- [x] Provision Exchange Online mailbox.
 - [x] Configure primary email address.
 - [x] Configure professional email alias.
 - [x] Enable sending from aliases.
 - [x] Test incoming email.
 - [x] Test outgoing email.
-- [ ] Test professional alias.
+- [x] Test professional alias.
 
 ### Email Security
 
