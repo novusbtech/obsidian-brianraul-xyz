@@ -8,6 +8,6 @@ Question/interview prep: **Want to be able to explain after you've finished:** w
 
 	My standard account is used for everyday activities, such as email and Microsoft 365 applications, while my administrative account is reserved for privileged tenant management.
 
-The reason behind this design is that everyday accounts are more frequently exposed to phishing, malicious attachments, and credential theft. If my standard account were compromised, the attacker would not automatically gain administrative control of the tenant.
+	The reason behind this design is that everyday accounts are more frequently exposed to phishing, malicious attachments, and credential theft. If my standard account were compromised, the attacker would not automatically gain administrative control of the tenant.
 
-This architecture reduces the attack surface and improves accountability when reviewing privileged activity.
+	This architecture reduces the attack surface and improves accountability when reviewing privileged activity.
