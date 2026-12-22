@@ -477,11 +477,11 @@ If verification continues to fail:
 - [ ] Create standard user account.
 - [ ] Assign Microsoft 365 Business Basic license.
 - [ ] Provision Exchange Online mailbox.
-- [ ] Configure primary email address.
-- [ ] Configure professional email alias.
-- [ ] Enable sending from aliases.
-- [ ] Test incoming email.
-- [ ] Test outgoing email.
+- [x] Configure primary email address.
+- [x] Configure professional email alias.
+- [x] Enable sending from aliases.
+- [x] Test incoming email.
+- [x] Test outgoing email.
 - [ ] Test professional alias.
 
 ### Email Security
