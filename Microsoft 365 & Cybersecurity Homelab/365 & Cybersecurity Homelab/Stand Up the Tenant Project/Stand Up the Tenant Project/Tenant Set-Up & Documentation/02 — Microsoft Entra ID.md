@@ -312,16 +312,16 @@ identity environment.
 
 ### Security Validation and Future Development
 
-- [ ] Verify standard user administrative roles
-- [ ] Validate emergency account recovery access
-- [ ] Configure emergency account monitoring
-- [ ] Review authentication methods
-- [ ] Review security defaults
-- [ ] Validate multifactor authentication
-- [ ] Review sign-in logs
-- [ ] Review audit logs
-- [ ] Practice granular role assignments
-- [ ] Explore Conditional Access
+- [x] Verify standard user administrative roles
+- [x] Validate emergency account recovery access
+- [x] Configure emergency account monitoring
+- [x] Review authentication methods
+- [x] Review security defaults
+- [x] Validate multifactor authentication
+- [x] Review sign-in logs
+- [x] Review audit logs
+- [x] Practice granular role assignments
+- [x] Explore Conditional Access
 - [ ] Explore Privileged Identity Management
 - [ ] Explore Identity Governance
 
