@@ -248,7 +248,7 @@ and Namecheap email forwarding MX records.
 
 #### Microsoft 365 MX Record
 
-`brianramirez-xyz.mail.protection.outlook.com`
+`**********.mail.protection.outlook.com`
 
 Priority: 0
 
