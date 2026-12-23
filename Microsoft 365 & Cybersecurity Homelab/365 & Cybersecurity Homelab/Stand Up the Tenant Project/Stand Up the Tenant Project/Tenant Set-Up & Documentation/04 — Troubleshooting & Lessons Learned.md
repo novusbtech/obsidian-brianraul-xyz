@@ -187,13 +187,13 @@ Purpose:
 Allows compatible email clients to automatically
 discover Exchange Online mailbox settings.
 
-| Property     | Value                    |
-| ------------ | ------------------------ |
-| Type         | CNAME                    |
-| Name         | autodiscover             |
-| Target       | autodiscover.outlook.com |
-| Proxy Status | DNS Only                 |
-| TTL          | 1 hour                   |
+| Property     | Value          |
+| ------------ | -------------- |
+| Type         | CNAME          |
+| Name         | autodiscover   |
+| Target       | ************** |
+| Proxy Status | DNS Only       |
+| TTL          | 1 hour         |
 
 ---
 
