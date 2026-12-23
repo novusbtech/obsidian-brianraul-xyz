@@ -193,7 +193,7 @@ discover Exchange Online mailbox settings.
 | Name         | ***            |
 | Target       | ************** |
 | Proxy Status | DNS Only       |
-| TTL          | 1 hour         |
+| TTL          |                |
 
 ---
 
