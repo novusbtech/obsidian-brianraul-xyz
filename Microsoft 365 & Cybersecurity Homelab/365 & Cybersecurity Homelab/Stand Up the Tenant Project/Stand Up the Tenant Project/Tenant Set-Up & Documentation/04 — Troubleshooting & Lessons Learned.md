@@ -511,7 +511,7 @@ Professional Alias:
 
 Administrative Role:
 
-None — Standard User
+None — 
 
 License:
 
