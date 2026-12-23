@@ -355,9 +355,9 @@ Action: Retain for initial monitoring.
 
 ### DMARC Policy Explanation
 
-- `v=DMARC1` — Specifies the DMARC version.
-- `p=none` — Requests monitoring without enforcement.
-- `rua` — Specifies the aggregate reporting destination.
+- — Specifies the DMARC version.
+- — Requests monitoring without enforcement.
+-  — Specifies the aggregate reporting destination.
 
 Future improvement:
 Review authentication results before moving
