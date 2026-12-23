@@ -288,7 +288,7 @@ Two separate SPF policies were configured.
 
 #### Microsoft 365 SPF
 
-`v=spf1 include:spf.protection.outlook.com -all`
+`*********************`
 
 #### Namecheap SPF
 
