@@ -438,14 +438,14 @@ If verification continues to fail:
 
 ## 10. Target DNS Configuration
 
-| Type | Name | Destination | Status |
-|---|---|---|---|
-| A | @ | 162.255.119.37 | Preserve |
-| CNAME | www | parkingpage.namecheap.com | Preserve |
-| CNAME | autodiscover | autodiscover.outlook.com | Keep |
-| MX | @ | brianramirez-xyz.mail.protection.outlook.com | Keep |
-| TXT | @ | Microsoft 365 SPF | Keep |
-| TXT | _dmarc | Cloudflare DMARC policy | Keep |
+| Type  | Name   | Destination             | Status   |
+| ----- | ------ | ----------------------- | -------- |
+| A     |        |                         | Preserve |
+| CNAME |        |                         | Preserve |
+| CNAME |        |                         | Keep     |
+| MX    |        |                         | Keep     |
+| TXT   |        |                         | Keep     |
+| TXT   | _dmarc | Cloudflare DMARC policy | Keep     |
 
 ### Expected Email Configuration
 
