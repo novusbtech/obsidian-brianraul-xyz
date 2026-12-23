@@ -515,8 +515,6 @@ None — Standard User
 
 License:
 
-Microsoft 365 Business Basic
-
 ### Design Rationale
 
 Use one licensed mailbox with multiple email
