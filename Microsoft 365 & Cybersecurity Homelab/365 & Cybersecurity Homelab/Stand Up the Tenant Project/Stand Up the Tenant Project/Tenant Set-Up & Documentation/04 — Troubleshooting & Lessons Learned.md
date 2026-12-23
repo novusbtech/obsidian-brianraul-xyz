@@ -341,11 +341,11 @@ Action: Leave unchanged during email troubleshooting.
 
 ### DMARC Record
 
-| Property | Value |
-|---|---|
-| Type | TXT |
-| Name | _dmarc |
-| Proxy | DNS Only |
+| Property | Value    |
+| -------- | -------- |
+| Type     | TXT      |
+| Name     | _        |
+| Proxy    | DNS Only |
 
 Current value:
 
