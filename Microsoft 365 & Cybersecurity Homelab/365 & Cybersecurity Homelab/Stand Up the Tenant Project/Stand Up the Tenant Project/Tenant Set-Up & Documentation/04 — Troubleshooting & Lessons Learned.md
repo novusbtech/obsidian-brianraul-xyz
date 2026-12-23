@@ -160,9 +160,9 @@ Routes incoming email to Microsoft Exchange Online.
 | Property    | Value |
 | ----------- | ----- |
 | Type        | MX    |
-| Name        | @     |
+| Name        |       |
 | Destination |       |
-| Priority    | 0     |
+| Priority    |       |
 | TTL         | Auto  |
 
 ### SPF Record
@@ -172,10 +172,10 @@ Authorizes Microsoft 365 to send email on behalf
 of the domain.
 
 | Property | Value |
-|---|---|
-| Type | TXT |
-| Name | @ |
-| TTL | 1 hour |
+| -------- | ----- |
+| Type     | TXT   |
+| Name     |       |
+| TTL      |       |
 
 Value:
 
