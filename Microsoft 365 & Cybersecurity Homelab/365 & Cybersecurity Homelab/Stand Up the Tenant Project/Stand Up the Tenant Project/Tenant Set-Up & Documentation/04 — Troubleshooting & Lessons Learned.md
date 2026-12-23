@@ -157,13 +157,13 @@ Personal and Professional Email
 Purpose:
 Routes incoming email to Microsoft Exchange Online.
 
-| Property | Value |
-|---|---|
-| Type | MX |
-| Name | @ |
-| Destination | brianramirez-xyz.mail.protection.outlook.com |
-| Priority | 0 |
-| TTL | Auto |
+| Property    | Value |
+| ----------- | ----- |
+| Type        | MX    |
+| Name        | @     |
+| Destination |       |
+| Priority    | 0     |
+| TTL         | Auto  |
 
 ### SPF Record
 
