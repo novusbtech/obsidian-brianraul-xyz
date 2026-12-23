@@ -319,12 +319,12 @@ policy rather than creating another SPF record.
 
 ### Website A Record
 
-| Property | Value |
-|---|---|
-| Type | A |
-| Name | @ |
-| Address | 162.255.119.37 |
-| Proxy | Proxied |
+| Property | Value   |
+| -------- | ------- |
+| Type     | A       |
+| Name     | @       |
+| Address  |         |
+| Proxy    | Proxied |
 
 Action: Leave unchanged during email troubleshooting.
 
