@@ -387,7 +387,7 @@ Remove:
 
 Retain:
 
-`v=spf1 include:spf.protection.outlook.com -all`
+
 
 ### Step 4 — Verify Autodiscover
 
