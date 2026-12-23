@@ -190,7 +190,7 @@ discover Exchange Online mailbox settings.
 | Property     | Value          |
 | ------------ | -------------- |
 | Type         | CNAME          |
-| Name         | autodiscover   |
+| Name         | ***            |
 | Target       | ************** |
 | Proxy Status | DNS Only       |
 | TTL          | 1 hour         |
