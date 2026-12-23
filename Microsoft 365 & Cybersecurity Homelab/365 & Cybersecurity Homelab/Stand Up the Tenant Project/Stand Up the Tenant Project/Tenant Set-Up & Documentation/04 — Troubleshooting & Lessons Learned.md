@@ -66,7 +66,7 @@ Domain: `brianramirez.xyz`
 
 Planned email addresses:
 
-- `brian@brianramirez.xyz`
+- `***********@brianramirez.xyz`
 - `brian.ramirez@brianramirez.xyz`
 
 ### Secondary Domain
