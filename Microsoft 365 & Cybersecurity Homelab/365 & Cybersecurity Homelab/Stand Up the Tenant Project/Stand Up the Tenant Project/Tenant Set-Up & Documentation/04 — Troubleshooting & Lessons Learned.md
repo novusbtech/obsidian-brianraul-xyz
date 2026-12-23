@@ -126,7 +126,7 @@ Benefits:
 
 ### Authoritative Nameservers
 
-- `******.ns.******.com`
+- `******.****.******.com`
 - `*******.ns.*****.com`
 
 Microsoft 365 identified these nameservers during
