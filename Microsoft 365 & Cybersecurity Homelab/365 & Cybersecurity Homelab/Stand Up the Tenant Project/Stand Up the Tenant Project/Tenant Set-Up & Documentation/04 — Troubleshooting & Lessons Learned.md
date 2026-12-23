@@ -127,7 +127,7 @@ Benefits:
 ### Authoritative Nameservers
 
 - `conrad.ns.******.com`
-- `joan.ns.*****.com`
+- `*******.ns.*****.com`
 
 Microsoft 365 identified these nameservers during
 the DNS verification process.
