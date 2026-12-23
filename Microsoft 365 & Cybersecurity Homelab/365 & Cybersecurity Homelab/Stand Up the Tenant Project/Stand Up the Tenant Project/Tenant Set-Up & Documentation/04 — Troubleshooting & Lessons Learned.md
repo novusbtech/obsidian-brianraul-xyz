@@ -292,7 +292,7 @@ Two separate SPF policies were configured.
 
 #### Namecheap SPF
 
-`v=spf1 include:spf.efwd.registrar-servers.com ~all`
+**********************
 
 ### Analysis
 
