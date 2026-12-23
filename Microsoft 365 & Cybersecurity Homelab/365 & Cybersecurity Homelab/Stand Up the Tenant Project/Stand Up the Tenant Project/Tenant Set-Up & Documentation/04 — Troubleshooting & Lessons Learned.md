@@ -341,15 +341,15 @@ Action: Leave unchanged during email troubleshooting.
 
 ### DMARC Record
 
-| Property | Value    |
-| -------- | -------- |
-| Type     | TXT      |
-| Name     | _        |
-| Proxy    | DNS Only |
+| Property | Value |
+| -------- | ----- |
+| Type     | TXT   |
+| Name     | _     |
+| Proxy    |       |
 
 Current value:
 
-`v=DMARC1; p=none; rua=mailto:ce26486d93334f45a9f7ec63323f18d9@dmarc-reports.cloudflare.net`
+
 
 Action: Retain for initial monitoring.
 
