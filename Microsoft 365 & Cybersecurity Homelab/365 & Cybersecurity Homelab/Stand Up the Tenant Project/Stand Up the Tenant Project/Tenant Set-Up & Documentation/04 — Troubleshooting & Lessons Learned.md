@@ -331,11 +331,11 @@ Action: Leave unchanged during email troubleshooting.
 ### Website WWW Record
 
 | Property | Value |
-|---|---|
-| Type | CNAME |
-| Name | www |
-| Target | parkingpage.namecheap.com |
-| Proxy | Proxied |
+| -------- | ----- |
+| Type     | CNAME |
+| Name     | www   |
+| Target   |       |
+| Proxy    |       |
 
 Action: Leave unchanged during email troubleshooting.
 
