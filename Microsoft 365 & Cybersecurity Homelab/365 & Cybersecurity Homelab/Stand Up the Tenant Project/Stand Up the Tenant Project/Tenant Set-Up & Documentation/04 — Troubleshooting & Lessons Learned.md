@@ -403,9 +403,9 @@ Confirm:
 Confirm:
 
 - Type: MX
-- Name: @
-- Destination: brianramirez-xyz.mail.protection.outlook.com
-- Priority: 0
+- Name: 
+- Destination: 
+- Priority: 
 
 ### Step 6 — Retry Microsoft 365 Verification
 
