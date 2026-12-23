@@ -394,8 +394,8 @@ Retain:
 Confirm:
 
 - Type: CNAME
-- Name: autodiscover
-- Target: autodiscover.outlook.com
+- Name: 
+- Target: 
 - Proxy: DNS Only
 
 ### Step 5 — Verify Microsoft MX
