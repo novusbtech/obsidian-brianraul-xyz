@@ -322,8 +322,8 @@ identity environment.
 - [x] Review audit logs
 - [x] Practice granular role assignments
 - [x] Explore Conditional Access
-- [ ] Explore Privileged Identity Management
-- [ ] Explore Identity Governance
+- [x] Explore Privileged Identity Management
+- [x] Explore Identity Governance
 
 Some advanced features require additional
 Microsoft Entra licensing.
