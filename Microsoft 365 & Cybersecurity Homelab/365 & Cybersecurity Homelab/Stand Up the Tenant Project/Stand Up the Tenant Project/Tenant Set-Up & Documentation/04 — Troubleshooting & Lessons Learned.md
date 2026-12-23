@@ -503,11 +503,11 @@ Display Name: Brian Ramirez
 
 Primary Email:
 
-`brian@brianramirez.xyz`
+`brianramirez.xyz`
 
 Professional Alias:
 
-`brian@brianramirez.xyz`
+`brianramirez.xyz`
 
 Administrative Role:
 
