@@ -76,3 +76,51 @@ It reinforced the importance of validating provisioning results, reviewing error
 ---
 
 **Documentation note:** Capture a screenshot of the Bulk Operation Results page or a sanitized copy of the error report as supporting evidence. Never include temporary passwords or other credentials in the portfolio.
+
+### 7. Final Verification and Successful Provisioning
+
+After correcting the domain value in the CSV file, I repeated the bulk user creation operation.
+
+**Final outcome:** Successful
+
+- All nine remaining employee accounts were successfully provisioned.
+    
+- The original three manually created accounts remained in place.
+    
+- The Narsil directory now contains all 12 simulated employee accounts.
+    
+- The incorrect domain issue was resolved.
+    
+- The final provisioning outcome was verified in Microsoft Entra ID.
+    
+
+**Final Account Count:**
+
+|Provisioning Method|Accounts|
+|---|---|
+|Manual provisioning|3|
+|CSV bulk provisioning|9|
+|**Total Narsil employees**|**12**|
+
+**Final Status:** Successfully completed.
+
+### 8. Key Skills Demonstrated
+
+- Microsoft Entra ID user provisioning
+    
+- CSV-based bulk account creation
+    
+- Bulk-operation result analysis
+    
+- Provisioning error troubleshooting
+    
+- Domain validation
+    
+- Root-cause identification
+    
+- Account provisioning verification
+    
+
+**Portfolio takeaway:**
+
+"Successfully provisioned a 12-user simulated corporate directory using a combination of manual and CSV-based bulk provisioning. Identified and resolved a tenant-domain mismatch through Entra ID bulk-operation result analysis, then verified successful account creation."
