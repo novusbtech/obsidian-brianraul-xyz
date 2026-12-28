@@ -1,4 +1,10 @@
-Build, configure, secure, and document a Microsoft 365 environment while developing practical skills in systems administration, identity management, and cybersecurity.
+## Build a fake company
 
-**What to be able to explain after you've finished:** why admin and daily accounts are separate, and what the break-glass account is for.
+- Invent a company of 10–15 users across 3–4 departments (IT, HR, Finance, Sales)
+- Create two or three users by hand, filling in job title, department and manager
+- Create the rest in bulk with a CSV upload
+- Create a security group per department and add the members
+- Create one Microsoft 365 group and note how it differs from a security group
+- You don’t have to worry about licenses, if you wanted to purchase one additional basic license you could.
 
+**Be able to explain:** security group vs. Microsoft 365 group vs. distribution list, and why you assign access to groups instead of individuals. Also, what is a shared mailbox? Do you need a license to view it?
