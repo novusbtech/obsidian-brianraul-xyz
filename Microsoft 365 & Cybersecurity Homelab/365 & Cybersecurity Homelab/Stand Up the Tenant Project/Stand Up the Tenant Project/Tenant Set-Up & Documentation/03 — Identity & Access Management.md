@@ -365,3 +365,14 @@ controls and recovery mechanisms.
 | 2026-12-22 | Documented emergency access strategy |
 | 2026-12-22 | Documented least privilege implementation |
 
+03 — IAM/
+└── 02 — Narsil Corporate IAM/
+    ├── 00 - Narsil Company Overview.md
+    ├── 01 - Organizational Structure.md
+    ├── 02 - Manual User Provisioning.md
+    ├── 03 - Bulk User Provisioning.md
+    ├── 04 - Security Groups.md
+    ├── 05 - Microsoft 365 Groups.md
+    ├── 06 - Distribution Lists.md
+    ├── 07 - Shared Mailboxes.md
+    └── 08 - Lessons Learned.md
