@@ -8,3 +8,19 @@
 - You don’t have to worry about licenses, if you wanted to purchase one additional basic license you could.
 
 **Be able to explain:** security group vs. Microsoft 365 group vs. distribution list, and why you assign access to groups instead of individuals. Also, what is a shared mailbox? Do you need a license to view it?
+# Narsil Defense Technologies
+
+## Company Overview
+- [[Narsil Company Overview]]
+- [[Narsil Organizational Structure]]
+
+## Identity & Access Management
+- [[Narsil User Provisioning]]
+- [[Narsil Role Assignments]]
+
+## Security & Compliance
+- [[Narsil Security Architecture]]
+- [[Narsil Access Control Policies]]
+
+## Project Documentation
+- [[Project Overview]]
