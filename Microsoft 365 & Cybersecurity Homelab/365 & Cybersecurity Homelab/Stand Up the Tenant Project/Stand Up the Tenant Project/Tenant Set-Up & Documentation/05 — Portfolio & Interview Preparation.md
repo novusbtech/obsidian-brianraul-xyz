@@ -30,7 +30,7 @@ Question/interview prep: **Want to be able to explain after you've finished:** w
 
 *Rather than simply configuring Microsoft 365 for functionality, I wanted to design the environment with security, accountability, and recoverability in mind.*
 
-##### IAM and Professional Takeaway
+#### IAM and Professional Takeaway
 
 This exercise provided practical experience troubleshooting identity lifecycle provisioning through Microsoft Entra ID.
 
