@@ -23,4 +23,4 @@
 - [[Narsil Access Control Policies]]
 
 ## Project Documentation
-- [[Troubleshooting & Lessons]]
+- [[Narsil Troubleshooting & Lessons]]
