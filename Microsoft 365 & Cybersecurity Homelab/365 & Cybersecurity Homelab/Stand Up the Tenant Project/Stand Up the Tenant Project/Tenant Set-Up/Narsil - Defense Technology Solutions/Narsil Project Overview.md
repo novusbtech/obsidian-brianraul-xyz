@@ -24,4 +24,3 @@
 
 ## Project Documentation
 - [[Project Overview]]
-- Troubleshooting & Lesso
