@@ -1,2 +1,2 @@
-[[Project Overview]]![[Architecture Diagram.png]]
+[[]]![[Architecture Diagram.png]]
 ![[M365 Tenant Architecture.png]]
