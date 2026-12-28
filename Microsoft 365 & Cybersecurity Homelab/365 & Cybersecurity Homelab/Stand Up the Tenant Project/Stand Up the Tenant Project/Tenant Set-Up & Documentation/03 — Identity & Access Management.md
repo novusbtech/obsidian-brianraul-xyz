@@ -375,4 +375,4 @@ controls and recovery mechanisms.
     ├── 05 - Microsoft 365 Groups.md
     ├── 06 - Distribution Lists.md
     ├── 07 - Shared Mailboxes.md
-    └── 08 - Lessons Learned.md
+    └── 08 - Lessons Learned.md 
