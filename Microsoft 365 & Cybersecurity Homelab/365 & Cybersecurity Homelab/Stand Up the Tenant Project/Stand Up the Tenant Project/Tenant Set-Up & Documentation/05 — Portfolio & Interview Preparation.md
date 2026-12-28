@@ -29,3 +29,13 @@ Question/interview prep: **Want to be able to explain after you've finished:** w
 *I also incorporated business continuity and risk mitigation by establishing an emergency access account.*
 
 *Rather than simply configuring Microsoft 365 for functionality, I wanted to design the environment with security, accountability, and recoverability in mind.*
+
+IAM and Professional Takeaway
+
+This exercise provided practical experience troubleshooting identity lifecycle provisioning through Microsoft Entra ID.
+
+It reinforced the importance of validating provisioning results, reviewing error reports, identifying root causes, and correcting source data before retrying an operation.
+
+**Interview talking point:**
+
+"While configuring a simulated corporate environment in Microsoft Entra ID, I encountered a failure during bulk user provisioning. Although the CSV uploaded successfully, the accounts were not created. I downloaded and reviewed the bulk-operation results file, identified an incorrect tenant domain in the CSV, and isolated the issue to the source data. This reinforced the importance of validating provisioning outcomes rather than assuming a successful file upload means successful account creation."
