@@ -15,8 +15,7 @@ User provisioning is the creation and configuration of a digital identity. It do
 ## 2. Provisioning Environment
 
 - **Directory:** Microsoft Entra ID
-- **Tenant:** `brianraulsystems.*******
-*******.com`
+- **Tenant:** `brianraulsystems.**************.com`
 - **Company attribute:** Narsil
 - **Provisioning methods used:** Individual account creation and bulk CSV import
 - **Usage location:** United States, as entered for the planned accounts
