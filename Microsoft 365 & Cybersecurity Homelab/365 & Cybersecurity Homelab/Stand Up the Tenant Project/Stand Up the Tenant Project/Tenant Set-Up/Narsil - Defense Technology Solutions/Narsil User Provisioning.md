@@ -2,7 +2,7 @@
 
 > **Document type:** Identity lifecycle and onboarding procedure  
 > **Platform:** Microsoft Entra ID  
-> **Tenant domain:** `brianraullab.onmicrosoft.com`  
+> **Tenant domain:** `brianraulsystems.onmicrosoft.com`  
 > **Status:** Initial user provisioning completed; lifecycle procedure documented  
 > **Last updated:** 2026-12-28
 
