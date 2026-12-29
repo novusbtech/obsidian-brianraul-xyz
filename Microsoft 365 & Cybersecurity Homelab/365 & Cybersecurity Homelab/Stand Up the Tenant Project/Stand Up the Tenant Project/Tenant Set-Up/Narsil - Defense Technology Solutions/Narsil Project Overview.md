@@ -22,6 +22,7 @@
 ## Security & Compliance
 - [[Narsil Security Architecture]]
 - [[Narsil Access Control Policies]]
+-   [[Narsil Security Groups]]
 
 ## Project Documentation
 - [[Narsil Troubleshooting & Lessons]]
