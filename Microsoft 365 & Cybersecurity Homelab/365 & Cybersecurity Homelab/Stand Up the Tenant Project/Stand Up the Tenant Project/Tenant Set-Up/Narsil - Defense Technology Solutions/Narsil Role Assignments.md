@@ -97,3 +97,4 @@ Do not treat this initial register as a live directory export. Reconcile it with
 - [[Narsil User Provisioning]]
 - [[Narsil Security Architecture]]
 - [[Narsil Access Control Policies]]
+- [[Narsil Security Groups]]
