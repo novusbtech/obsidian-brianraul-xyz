@@ -36,14 +36,14 @@ The Narsil environment is being used to demonstrate and document practical skill
 
 ## 4. Technology Environment
 
-| Component | Lab implementation / purpose |
-|---|---|
-| Microsoft 365 | Cloud productivity and identity environment |
-| Microsoft Entra ID | Cloud identity directory and access management |
-| Tenant domain | `brianraullab.onmicrosoft.com` |
-| Company context | Narsil Defense Technologies |
-| User provisioning | Entra ID individual creation and bulk CSV import |
-| Documentation | Obsidian Markdown knowledge base |
+| Component          | Lab implementation / purpose                     |
+| ------------------ | ------------------------------------------------ |
+| Microsoft 365      | Cloud productivity and identity environment      |
+| Microsoft Entra ID | Cloud identity directory and access management   |
+| Tenant domain      | `brianraullab.onmicrosoft.com`                   |
+| Company context    | Narsil Defense Technologies                      |
+| User provisioning  | Entra ID individual creation and bulk CSV import |
+| Documentation      | Obsidian Markdown knowledge base                 |
 
 The tenant's technical domain is the Microsoft 365 lab domain. Narsil is the fictional company represented inside that tenant; it is not a separate Microsoft tenant.
 
