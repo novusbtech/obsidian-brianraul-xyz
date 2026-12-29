@@ -40,6 +40,6 @@ It reinforced the importance of validating provisioning results, reviewing error
 
 "While configuring a simulated corporate environment in Microsoft Entra ID, I encountered a failure during bulk user provisioning. Although the CSV uploaded successfully, the accounts were not created. I downloaded and reviewed the bulk-operation results file, identified an incorrect tenant domain in the CSV, and isolated the issue to the source data. This reinforced the importance of validating provisioning outcomes rather than assuming a successful file upload means successful account creation."
 
-## Interview Talking Point
+##### Interview Talking Point
 
 "During my Microsoft 365 IAM homelab, I encountered a service provisioning limitation where successfully created Entra ID users were unavailable as Exchange distribution list members. I identified the licensing dependency and documented the limitation rather than creating duplicate identities or introducing unnecessary licensing costs."
