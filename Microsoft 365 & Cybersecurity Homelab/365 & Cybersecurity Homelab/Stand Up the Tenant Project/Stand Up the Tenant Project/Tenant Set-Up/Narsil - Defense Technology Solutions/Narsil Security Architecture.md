@@ -35,6 +35,7 @@ Microsoft 365 services and approved resources
 
 The diagram represents the logical design. Individual controls and service integrations must be configured and tested before they can be described as operational.
 
+
 ## 3. Core Security Principles
 
 ### Identity as the security boundary
