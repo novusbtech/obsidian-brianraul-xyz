@@ -81,3 +81,4 @@ For each user, review the account's profile in the Microsoft Entra admin center 
 - [[Narsil User Provisioning]]
 - [[Narsil Role Assignments]]
 - [[Narsil Access Control Policies]]
+- [[Narsil Security Groups]]
