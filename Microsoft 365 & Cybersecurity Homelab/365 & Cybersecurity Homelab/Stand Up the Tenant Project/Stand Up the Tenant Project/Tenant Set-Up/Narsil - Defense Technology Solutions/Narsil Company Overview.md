@@ -56,6 +56,7 @@ The company structure, policies, and architecture in these documents are design 
 ## 6. Related Documentation
 
 - [[Narsil Organizational Structure]]
+- [[Narsil Security Groups]]
 - [[Narsil User Provisioning]]
 - [[Narsil Role Assignments]]
 - [[Narsil Security Architecture]]
