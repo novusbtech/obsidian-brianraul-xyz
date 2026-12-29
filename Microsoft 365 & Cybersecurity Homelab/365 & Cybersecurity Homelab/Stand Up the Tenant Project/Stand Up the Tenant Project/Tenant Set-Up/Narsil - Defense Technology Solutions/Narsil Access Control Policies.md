@@ -160,3 +160,4 @@ The policy owner should review this baseline when the lab's services, user roles
 - [[Narsil User Provisioning]]
 - [[Narsil Role Assignments]]
 - [[Narsil Security Architecture]]
+- [[Narsil Security Groups]]
