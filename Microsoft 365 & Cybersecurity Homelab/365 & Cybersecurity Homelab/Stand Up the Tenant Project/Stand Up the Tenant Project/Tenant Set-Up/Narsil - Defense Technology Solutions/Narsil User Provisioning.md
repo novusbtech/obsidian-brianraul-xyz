@@ -121,3 +121,4 @@ These are documented procedures; do not mark a lifecycle action as completed unt
 - [[Narsil Role Assignments]]
 - [[Narsil Security Architecture]]
 - [[Narsil Access Control Policies]]
+- [[Narsil Security Groups]]
