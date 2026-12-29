@@ -40,7 +40,7 @@ The Narsil environment is being used to demonstrate and document practical skill
 | ------------------ | ------------------------------------------------ |
 | Microsoft 365      | Cloud productivity and identity environment      |
 | Microsoft Entra ID | Cloud identity directory and access management   |
-| Tenant domain      | `brianraullab.onmicrosoft.com`                   |
+| Tenant domain      |                                                  |
 | Company context    | Narsil Defense Technologies                      |
 | User provisioning  | Entra ID individual creation and bulk CSV import |
 | Documentation      | Obsidian Markdown knowledge base                 |
