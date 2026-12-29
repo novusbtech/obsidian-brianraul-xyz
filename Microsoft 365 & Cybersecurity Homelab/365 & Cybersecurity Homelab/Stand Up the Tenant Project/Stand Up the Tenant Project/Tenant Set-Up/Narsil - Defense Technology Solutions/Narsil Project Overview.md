@@ -17,7 +17,7 @@
 ## Identity & Access Management
 - [[Narsil User Provisioning]]
 - [[Narsil Role Assignments]]
-- 
+-  [[Narsil Security Groups]]
 
 ## Security & Compliance
 - [[Narsil Security Architecture]]
