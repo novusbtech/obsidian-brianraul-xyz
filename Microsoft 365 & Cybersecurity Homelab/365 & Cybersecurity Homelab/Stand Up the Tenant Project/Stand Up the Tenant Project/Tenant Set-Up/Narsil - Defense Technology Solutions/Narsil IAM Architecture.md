@@ -1,1 +1,0 @@
-![[Narsil IAM Architecture.png]]
